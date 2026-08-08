@@ -8,6 +8,8 @@ public class IndexContoroller {
     @GetMapping("/")
     public String index(){
         System.out.println("Hello World");
-        return "HELLO WORLD";
+        System.out.println("hello world2");
+        return "Hello World";
+
     }
 }
